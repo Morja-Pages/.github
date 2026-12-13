@@ -15,8 +15,12 @@ For each project, only the latest release receives security fixes.
 Report vulnerabilities privately using GitHub's private vulnerability reporting: open the affected repository, go
 to the **Security** tab and choose **Report a vulnerability**.
 
-Users of an application who do not use GitHub can report security problems through its contact form, if the
-application provides one.
+If a repository does not offer **Report a vulnerability**, open a discussion in that repository that only asks for a
+private contact, without any details about the vulnerability. The maintainers will get in touch with you.
+
+Users of an application who do not use GitHub can report security problems through the contact page of the
+developers in the application, if it provides one. The contact page transmits security reports privately to the
+maintainers. Do not use contact forms that are addressed to the operators of an installation.
 
 Please include as much of the following information as possible:
 
