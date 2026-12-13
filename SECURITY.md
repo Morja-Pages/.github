@@ -1,6 +1,6 @@
 # Security Policy
 
-This security policy applies to all repositories of the Morja-Pages organization that do not have their own.
+This security policy applies to all repositories of the MorjaHome organization that do not have their own.
 
 ## Supported Versions
 

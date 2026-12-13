@@ -1,6 +1,6 @@
 # Support
 
-Thank you for using a project of the Morja-Pages organization. This page explains where to get help.
+Thank you for using a project of the MorjaHome organization. This page explains where to get help.
 
 | Topic | Where |
 |-------|-------|

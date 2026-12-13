@@ -2,7 +2,7 @@
 
 ## Scope
 
-This Code of Conduct applies within all spaces of the projects of the Morja-Pages organization: issues, pull
+This Code of Conduct applies within all spaces of the projects of the MorjaHome organization: issues, pull
 requests, discussions, reviews, commits, code, comments and any other content in its repositories. It also applies
 when an individual is officially representing a project in public spaces.
 

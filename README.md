@@ -1,6 +1,6 @@
 # .github
 
-This repository contains the default community health files of the Morja-Pages organization and its profile page.
+This repository contains the default community health files of the MorjaHome organization and its profile page.
 
 ## How the Default Files Work
 

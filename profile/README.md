@@ -1,4 +1,4 @@
-# Morja-Pages
+# MorjaHome
 
 Self-hosted web applications for family and friends.
 
@@ -6,7 +6,7 @@ Self-hosted web applications for family and friends.
 
 | Project | Description |
 |---------|-------------|
-| [WeddingWebsite](https://github.com/Morja-Pages/WeddingWebsite) | A self-hosted website for a wedding: landing page, RSVP, wish list, FAQ and photo and video sharing |
+| [WeddingWebsite](https://github.com/MorjaHome/WeddingWebsite) | A self-hosted website for a wedding: landing page, RSVP, wish list, FAQ and photo and video sharing |
 
 ## Contributing
 
